@@ -1,12 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8S7X3LYRVM');
-  </script>
+  <script src="/consent.js"></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Booking &amp; Contact | Renée Bulwin — Bleed Into Purpose</title>
@@ -23,16 +18,8 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <meta name="theme-color" content="hsl(40,43%,96%)">
   <link rel="canonical" href="https://bleed-into-purpose.github.io/booking.html">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="/fonts/fonts.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-8S7X3LYRVM');
-  </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -81,6 +68,7 @@
               <div class="form-group"><label for="audience-size">Estimated Audience Size <span class="req-note">(Optional)</span></label><input type="number" id="audience-size" name="audience-size" min="1"></div>
               <div class="form-group"><label for="message">Message Details <span class="req" aria-hidden="true">*</span></label><textarea id="message" name="message" required aria-required="true" aria-describedby="message-error" placeholder="Please include details about your inquiry."></textarea><p id="message-error" class="field-error" role="alert">Please include a message with details about your inquiry.</p></div>
               <button type="submit" class="btn-primary" style="width:100%;">Send Inquiry</button>
+              <p style="font-size:.85rem;margin-top:12px;">What you enter is sent through Formspree so Renée can reply. Please leave out private health details. <a href="privacy.html">Privacy notice</a></p>
             </form>
             <div id="form-success" style="display:none;text-align:center;padding:32px 24px;">
               <p style="font-family:var(--serif);font-size:1.4rem;font-style:italic;color:var(--fg);margin-bottom:12px;">Thank you for reaching out.</p>
